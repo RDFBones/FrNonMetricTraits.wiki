@@ -1,6 +1,6 @@
 * [Home](https://github.com/RDFBones/FrNonMetricTraits/wiki)
 * [Anthropological background](https://github.com/RDFBones/FrNonMetricTraits/wiki/Anthropological-background)
-* [General structure of FrCranMetr](https://github.com/RDFBones/FrNonMetricTraits/wiki/General-structure-of-FrCranMetr)
+* [General structure of FrCranMetr](https://github.com/RDFBones/FrNonMetricTraits/wiki/General-structure-of-FrNonMetricTraits)
 * [Investigation planning](https://github.com/RDFBones/FrNonMetricTraits/wiki/Investigation-planning)
      - [Study design](https://github.com/RDFBones/FrNonMetricTraits/wiki/Study-design)
 * [Study design execution](https://github.com/RDFBones/FrNonMetricTraits/wiki/Study-design-execution)
