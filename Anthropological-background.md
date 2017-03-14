@@ -9,7 +9,7 @@ FrNonMetricTraits comprises the following 14 cranial and mandibular non-metric t
 * Lambdoid ossicle
 * Metopic suture
 * Ossicle at bregma (located centrically, protruding into the frontal or parietal bones)
-* Ossicle at lambda (protruding into the occipital or parietal, triangular shape)
+* Ossicle at lambda (protruding into the occipital or parietal bones, triangular shape)
 * Parietal foramen
 * Partitioned temporal squama
 * Supraorbital foramen
