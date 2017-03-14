@@ -1,4 +1,4 @@
-During the data collection phase, non-metric traits are recorded on the material that the researcher had selected before and the results are stored as categorical measurement data of the type _PresenceDatum_. Although FrNonMetricTraits comprises 14 different cranial and mandibular non-metric traits, not all of them must be performed during an investigation - the completeness or taphonomic state of a skull may impede some of them.
+During the data collection phase, non-metric traits are recorded on the material that the researcher had selected before and the results are stored as categorical measurement data of the type _PresenceDatum_. Although FrNonMetricTraits comprises 14 different cranial and mandibular non-metric traits, not all of them must be examined during an investigation - the completeness or taphonomic state of a skull may impede some of them.
 
 [[/Graphs_FrNonMetricTraits/StudDesExe.jpg]]
 
