@@ -11,7 +11,7 @@ In case of FrNonMetricTraits, the data entry form used at Biological Anthropolog
 ### Assay specifications
 In the OBI ontology, assays are understood as the smallest units of scientific analysis. Thus, assessing cranial and mandibular non-metric traits means carrying out assays. In fact, assays are part of the study design execution and not part of the study design. The study design just contains several instances of the class 'Investigation assay specification’.
  
-While the protocol contains information on what non-metric traits should be recorded, the assay specifications contain exact definitions of the relevant traits taken from Hauser & DeStefano 1989 as well as synonyms used for these traits.
+While the protocol contains information on what non-metric traits should be recorded, the assay specifications contain exact definitions of the relevant traits taken from Hauser & DeStefano 1989 as well as common synonyms used for these traits.
 
 ### Specimen collection objectives
 In general, a specimen collection objective just advises the researcher to obtain material which is a potential input for the respective assay, i. e. a potential specimen (see [data collection](https://github.com/RDFBones/FrNonMetricTraits/wiki/Data-collection)). Thus, it does not define a specific specimen collection procedure. On the contrary, there may be several different specimen collection procedures which may satisfy the same specimen collection objective.
