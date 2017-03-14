@@ -1,4 +1,4 @@
-FrNonMetricTraits comprises the following 14 cranial and mandibular non-metric traits. For some of these traits, different characteristics might be present. To distinguish these characteristics of the same non-metric trait, integers are used to denote the characteristic which is observed. See [data collection](https://github.com/RDFBones/FrNonMetricTraits/wiki/Data-collection) for further information.
+FrNonMetricTraits comprises the following 14 cranial and mandibular non-metric traits. For some of these traits, different characteristics might be present (in brackets). To distinguish these characteristics of the same non-metric trait, integers are used to denote the characteristic which is observed. See [data collection](https://github.com/RDFBones/FrNonMetricTraits/wiki/Data-collection) for further information.
 
 ### Cranial non-metric traits
 * Biasterionic suture
