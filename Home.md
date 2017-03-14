@@ -6,7 +6,7 @@ Furthermore, FrNonMetricTraits is enriched with detailed descriptions of the non
 ## Wiki index
 The structure of the FrNonMetricTraits ontology is based on the concept of RDFBones extensions first elaborated in the extension FrSexEst. Thus, this wiki is shorter than the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) and focuses more on the anthropological workflow. Readers interested in developing their own extension should rather have a look at the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) which discusses some technical as well as philosophical/ontological issues related to extension writing. This wiki covers the following topics:
 * [Anthropological background](https://github.com/RDFBones/FrNonMetricTraits/wiki/Anthropological-background)
-* [General structure of FrCranMetr](https://github.com/RDFBones/FrNonMetricTraits/wiki/General-structure-of-FrCranMetr)
+* [General structure of FrNonMetricTraits](https://github.com/RDFBones/FrNonMetricTraits/wiki/General-structure-of-FrCranMetr)
 * [Investigation planning](https://github.com/RDFBones/FrNonMetricTraits/wiki/Investigation-planning)
      - [Study design](https://github.com/RDFBones/FrNonMetricTraits/wiki/Study-design)
 * [Study design execution](https://github.com/RDFBones/FrNonMetricTraits/wiki/Study-design-execution)
