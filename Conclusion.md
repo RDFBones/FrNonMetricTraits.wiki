@@ -1,3 +1,3 @@
 Most investigations end with a conclusion which gives an answer to the formulated research question or refers to the tested hypothesis. But in case of FrNonMetricTraits, there is no testable hypothesis and therefore no conclusion. A FrNonMetricTraits investigation is carried out just to obtain presence data for several non-metric traits. Using these data sets for ancestry estimation, for instance, requires another extension. However, there is a class Conclusion.FrNonMetricTraits since the RDFBones software assumes that every investigation has its conclusion. In this way, the GUI (graphical user interface) of the software can adapt generically to each extension. Thus, Conclusion.FrNonMetricTraits is just a dummy-class.
 
-[[/Graphs_FrNonMetricTraits/Conclusion.jpg]]
+[[/Graphs_FrNonMetricTraits/FrNonMetricTraits_Conclusion.JPG]]
